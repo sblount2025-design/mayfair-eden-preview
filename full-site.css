@@ -55,3 +55,4 @@ html.motion-ready .site-main .reveal-photo:not(.in-view){transform:scale(.985)}
 /* Where the source has no h1, the form title is the page headline. */
 .master-system .site-main #wpb-content-root>.editorial-row:first-child .vcex-heading-plain.form-headline{font:800 clamp(42px,8.2vw,96px)/1.02 'Schibsted Grotesk',sans-serif;letter-spacing:-.045em;text-transform:none}
 .master-system .site-main .form-headline .master-emphasis{display:block}
+.master-system:not(.home-master) .site-main #wpb-content-root>.editorial-row:first-child .vcex-heading-plain.form-headline:not(h1):not(h2):not(h3){font:800 clamp(42px,8.2vw,96px)/1.02 'Schibsted Grotesk',sans-serif;letter-spacing:-.045em;text-transform:none}
