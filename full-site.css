@@ -13,3 +13,5 @@
 .source-conflict{padding:20px 0;border-top:1px solid #b9a982;border-bottom:1px solid #b9a982;line-height:1.5;font-size:14px}
 
 .concept-credit{display:flex;align-items:center;gap:.55rem;margin-top:2rem;border-top:1px solid rgba(255,255,255,.2);padding-top:1rem;font-family:Schibsted Grotesk,sans-serif;font-size:12px;line-height:1.4;color:#f5f1e8}.concept-credit .blount-mark{width:24px;height:24px;flex:0 0 24px}.concept-credit strong{font-weight:800}
+/* Footer mirrors the dark concept header band. */
+.concept-footer{background:#241832;color:#f4f1e8;padding:24px 6%;font-family:'Schibsted Grotesk',sans-serif;font-size:13px;line-height:1.5}.concept-footer p{margin:0}.concept-footer nav{margin:12px 0;gap:8px 18px}.concept-footer .concept-credit{margin-top:16px;padding-top:12px;color:#f4f1e8}.concept-footer .blount-mark{width:24px;height:24px;flex-basis:24px}
