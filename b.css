@@ -13,3 +13,13 @@ html.motion-ready .reveal-text{opacity:0;transform:translateY(12px);transition:o
 html.motion-ready .reveal-photo.in-view,html.motion-ready .reveal-text.in-view{opacity:1;transform:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.reveal-photo,.reveal-text{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Proposal house type system */
+body{font-family:'Schibsted Grotesk',sans-serif;font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;letter-spacing:-.045em}
+.opening h1,.detail-intro h1{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:clamp(42px,8.2vw,96px);line-height:1.02;letter-spacing:-.045em}
+.opening h1 em,.detail-intro h1 em,.place-info h2 em,.chapter h2 em,.end h2 em{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:-.015em}
+.place-info h2,.chapter h2,.questions h2,.end h2{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:clamp(30px,4.6vw,56px);line-height:1.05;letter-spacing:-.04em}
+.eyebrow,.notice,.foot{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em}
+.opening .intro,.detail-intro .intro,.place-info p,.chapter .body,.list p{font-size:17px;line-height:1.55}
+@media(max-width:700px){.opening h1,.detail-intro h1{font-size:clamp(42px,8.2vw,96px);line-height:1.04;margin:34px 0}.opening .intro,.detail-intro .intro{margin-left:15%;max-width:85%}.open-action{margin-left:15%}.place-info h2,.chapter h2,.questions h2,.end h2{font-size:clamp(30px,4.6vw,56px);line-height:1.08}.brand{font-size:14px}}
