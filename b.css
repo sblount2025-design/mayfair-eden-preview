@@ -30,3 +30,13 @@ h1,h2,h3{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;letter-spaci
 .place-info .eyebrow{border-top-color:#2a5e0b}
 .chapter-head{border-top-color:#2a5e0b}
 .questions details{border-bottom-color:#2a5e0b}
+
+/* Directional link arrows, disabled for reduced motion. */
+@media (prefers-reduced-motion:no-preference){
+  .link span{display:inline-block;animation:arrow-right 1.6s ease-in-out infinite}
+  .open-action span{animation-name:arrow-down}
+  .end .link span{animation-name:arrow-diagonal}
+  @keyframes arrow-right{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,0)}}
+  @keyframes arrow-down{0%,100%{transform:translate(0,0)}50%{transform:translate(0,5px)}}
+  @keyframes arrow-diagonal{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+}
