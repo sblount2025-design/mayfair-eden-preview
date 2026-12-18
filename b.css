@@ -23,3 +23,10 @@ h1,h2,h3{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;letter-spaci
 .eyebrow,.notice,.foot{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em}
 .opening .intro,.detail-intro .intro,.place-info p,.chapter .body,.list p{font-size:17px;line-height:1.55}
 @media(max-width:700px){.opening h1,.detail-intro h1{font-size:clamp(42px,8.2vw,96px);line-height:1.04;margin:34px 0}.opening .intro,.detail-intro .intro{margin-left:15%;max-width:85%}.open-action{margin-left:15%}.place-info h2,.chapter h2,.questions h2,.end h2{font-size:clamp(30px,4.6vw,56px);line-height:1.08}.brand{font-size:14px}}
+
+/* Mayfair Eden forest-green accent on links and rules, kept small. */
+.link{border-bottom-color:#2a5e0b}
+.return{text-decoration-color:#2a5e0b}
+.place-info .eyebrow{border-top-color:#2a5e0b}
+.chapter-head{border-top-color:#2a5e0b}
+.questions details{border-bottom-color:#2a5e0b}
